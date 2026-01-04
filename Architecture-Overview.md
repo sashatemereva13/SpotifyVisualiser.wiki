@@ -30,8 +30,9 @@ of responsibilities.
 5. Backend stores and exposes results
 
 
-## Each layer
-- Routes: define endpoints and middleware
-- Controllers: validate input and orchestrate services
-- Services: contain all business logic
-- Database: isolated SQLite access
+Frontend
+   ↓
+Node Backend ───► SQLite
+   ↓
+Python Analysis Service
+
